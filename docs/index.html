@@ -4,111 +4,612 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#faf9f2" />
-    <title>Le potager partagé · Cour’Vert</title>
+    <meta
+      name="description"
+      content="Dessine ton potager, organise les soins à plusieurs et estime tes récoltes. Explore les écrans de Cour’Vert et essaie la démo de plantation."
+    />
+    <title>Cour’Vert · Plan et calendrier du potager partagé</title>
+    <meta property="og:title" content="Cour’Vert · Ton potager, à plusieurs." />
+    <meta
+      property="og:description"
+      content="Du plan aux récoltes, organise tes jardins avec tes proches et Pousko."
+    />
+    <meta
+      property="og:image"
+      content="https://kevinalp.github.io/courvert-site/apercu.png"
+    />
+    <meta property="og:locale" content="fr_FR" />
     <link rel="icon" href="courvert.svg" />
     <link rel="stylesheet" href="site.css" />
   </head>
-  <body>
+  <body class="home">
     <header>
       <a class="brand" href="index.html"
         ><img src="courvert.svg" width="42" height="42" alt="" />Cour’Vert</a
       >
       <nav>
-        <a href="index.html#decouvrir">Découvrir</a
-        ><a href="mailto:pouskogrow@gmail.com">Contact</a
-        ><a href="index.html#beta">Bêta Android</a>
+        <a href="#visite">Aperçu</a><a href="#guide">Fonctionnalités</a
+        ><a href="#essai">Démo</a
+        ><a href="mailto:pouskogrow@gmail.com">Contact</a>
       </nav>
+      <a class="btn" href="#beta">Rejoindre la bêta <span>↗</span></a>
     </header>
     <main>
       <section class="hero">
-        <div>
-          <span class="tag">Bêta Android</span>
-          <h1>Ton potager,<br /><em>à portée de main.</em></h1>
+        <div class="copy">
+          <small><i></i> Bêta Android</small>
+          <h1>Ton potager,<br /><em>à plusieurs.</em></h1>
           <p>
-            Dessine tes parcelles, suis tes plantations et retrouve qui a arrosé
-            les tomates. Cour’Vert t’accompagne au jardin, seul ou à plusieurs.
+            Où planter le basilic ? Qui a arrosé hier ? Quand cueillir les
+            tomates ? Retrouve le plan, les soins et les récoltes de tes jardins
+            au même endroit.
           </p>
-          <a class="btn" href="#beta">Rejoindre la bêta <span>↗</span></a>
+          <div class="actions">
+            <a class="btn" href="#beta">Essayer sur Android <span>↓</span></a
+            ><a href="#visite">Voir les écrans <span>↓</span></a>
+          </div>
         </div>
-        <div class="art">
-          <div class="sun"></div>
-          <img
-            src="accueil.png"
-            alt="Accueil de Cour’Vert avec la carte du jardin"
-          />
-          <div
-            class="mascot"
-            role="img"
-            aria-label="Pousko, la mascotte de Cour’Vert"
-          ></div>
+        <div class="stage">
+          <div class="phone">
+            <img
+              src="ecran-accueil.webp"
+              width="792"
+              height="1628"
+              fetchpriority="high"
+              alt="Accueil de Cour’Vert avec Potager, Social, Agenda, Actualités, Jeux et Magasin"
+            />
+          </div>
+          <div class="sprite" role="img" aria-label="Pousko te salue"></div>
+        </div>
+      </section>
+      <section id="visite" aria-labelledby="titre-visite">
+        <div class="sequence">
+          <small>Dans l’application · 1.0.1</small>
+          <h2 id="titre-visite">Une saison <em>en images.</em></h2>
+          <div class="choices" role="group" aria-label="Choisir un écran">
+            <button aria-pressed="true" aria-controls="vue-0">Plan</button
+            ><button aria-pressed="false" aria-controls="vue-1">Fiches</button
+            ><button aria-pressed="false" aria-controls="vue-2">Agenda</button
+            ><button aria-pressed="false" aria-controls="vue-3">Suivi</button
+            ><button aria-pressed="false" aria-controls="vue-4">Forum</button
+            ><button aria-pressed="false" aria-controls="vue-5">Messages</button
+            ><button aria-pressed="false" aria-controls="vue-6">Tutoriel</button
+            ><button aria-pressed="false" aria-controls="vue-7">Jeux</button
+            ><button aria-pressed="false" aria-controls="vue-8">Magasin</button>
+          </div>
+        </div>
+        <div class="slides" aria-live="polite">
+          <article id="vue-0">
+            <div>
+              <h3>Où reste-t-il de la place ?</h3>
+              <p>
+                Dessine une parcelle, réserve une zone pour les prochains semis
+                et distingue tes variétés par couleur. Touche un plant pour
+                retrouver ses soins.
+              </p>
+              <a class="more" href="#fiche-1">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-plan.webp"
+              aria-label="Agrandir l’écran · Plan"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-plan.webp"
+                alt="Plan du jardin Les Capucines et ses six cultures"
+            /></a>
+          </article>
+          <article id="vue-1" hidden>
+            <div>
+              <h3>Quand repiquer les tomates ?</h3>
+              <p>
+                La fiche réunit les périodes de semis, le délai de germination
+                et les besoins de la plante. Une pousse inconnue ? Lance une
+                identification photo avec Pl@ntNet.
+              </p>
+              <a class="more" href="#fiche-3">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-culture.webp"
+              aria-label="Agrandir l’écran · Fiches"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-culture.webp"
+                alt="Calendrier de culture de la tomate"
+            /></a>
+          </article>
+          <article id="vue-2" hidden>
+            <div>
+              <h3>Que faire ce week-end ?</h3>
+              <p>
+                Passe du mois au programme du jour. Le nom du jardin accompagne
+                chaque tâche et un filtre permet de préparer une seule visite.
+              </p>
+              <a class="more" href="#fiche-6">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-agenda.webp"
+              aria-label="Agrandir l’écran · Agenda"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-agenda.webp"
+                alt="Calendrier avec un arrosage et une récolte le 12 juin"
+            /></a>
+          </article>
+          <article id="vue-3" hidden>
+            <div>
+              <h3>Les radis sont-ils récoltés ?</h3>
+              <p>
+                Coche les soins terminés et retrouve les suivants dans la liste
+                de la semaine. Chacun peut consulter ce qui a déjà été fait au
+                potager.
+              </p>
+              <a class="more" href="#fiche-7">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-suivi.webp"
+              aria-label="Agrandir l’écran · Suivi"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-suivi.webp"
+                alt="Tâches du jour et des sept prochains jours"
+            /></a>
+          </article>
+          <article id="vue-4" hidden>
+            <div>
+              <h3>Qui a déjà semé ses pois ?</h3>
+              <p>
+                Pose ta question à la communauté. Recherche une discussion,
+                réponds, vote et suis les jardiniers dont les conseils te
+                plaisent.
+              </p>
+              <a class="more" href="#fiche-9">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-forum.webp"
+              aria-label="Agrandir l’écran · Forum"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-forum.webp"
+                alt="Question de Jules sur le semis des pois"
+            /></a>
+          </article>
+          <article id="vue-5" hidden>
+            <div>
+              <h3>Deux plants à partager ?</h3>
+              <p>
+                Retrouve un jardinier par son pseudo et organise un échange en
+                privé. Les conversations sont chiffrées. Garde ta clé de
+                messagerie si tu changes de téléphone.
+              </p>
+              <a class="more" href="#fiche-10">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-chat.webp"
+              aria-label="Agrandir l’écran · Messages"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-chat.webp"
+                alt="Conversation de démonstration entre Iris et Jules"
+            /></a>
+          </article>
+          <article id="vue-6" hidden>
+            <div>
+              <h3>Par où commencer ?</h3>
+              <p>
+                Pousko te montre où appuyer directement dans l’application.
+                Choisis ta visite et avance à ton rythme, étape par étape.
+              </p>
+              <a class="more" href="#fiche-13">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-guide.webp"
+              aria-label="Agrandir l’écran · Tutoriel"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-guide.webp"
+                alt="Pousko indique le bouton Catalogue"
+            /></a>
+          </article>
+          <article id="vue-7" hidden>
+            <div>
+              <h3>Une pause au jardin ?</h3>
+              <p>
+                Retrouve les paires, devine le mot du jour ou fusionne les
+                plantes. Chaque victoire récompensée fait voyager tes Koro vers
+                le solde.
+              </p>
+              <a class="more" href="#fiche-11">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-jeux.webp"
+              aria-label="Agrandir l’écran · Jeux"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-jeux.webp"
+                alt="Les trois mini-jeux et leurs récompenses"
+            /></a>
+          </article>
+          <article id="vue-8" hidden>
+            <div>
+              <h3>Quel style pour Pousko ?</h3>
+              <p>
+                Essaie un canotier, un imperméable ou une paire de lunettes.
+                Débloque tes favoris avec les Koro gagnés en jardinant, en
+                jouant ou en suivant les visites.
+              </p>
+              <a class="more" href="#fiche-11">En savoir plus ↓</a>
+            </div>
+            <a
+              class="screen"
+              href="ecran-chapeau.webp"
+              aria-label="Agrandir l’écran · Magasin"
+              ><img
+                width="792"
+                height="1628"
+                loading="lazy"
+                src="ecran-chapeau.webp"
+                alt="Pousko essaie le canotier du magasin"
+            /></a>
+          </article>
+        </div>
+        <div class="turn">
+          <button aria-label="Écran précédent">←</button
+          ><output id="position">1 / 9</output
+          ><button aria-label="Écran suivant">→</button>
         </div>
       </section>
       <section id="decouvrir">
-        <h2>Une saison avec Cour’Vert</h2>
-        <div class="features">
+        <small>Au quotidien</small>
+        <h2>Du premier trait <em>à la récolte.</em></h2>
+        <div class="stories">
           <article>
-            <i></i>
-            <h3>Trace ton jardin</h3>
+            <img src="garden-map.svg" alt="" loading="lazy" />
+            <h3>Dessine ton jardin</h3>
             <p>
-              Dessine la parcelle, puis glisse le doigt pour planter une rangée.
-              Cour’Vert respecte l’espacement prévu sur la fiche du plant.
+              Trace les contours de tes parcelles sur la carte. Place tes plants
+              en suivant l’espacement conseillé pour chaque variété.
             </p>
+            <a class="more" href="#fiche-1">Explorer le plan ↓</a>
           </article>
           <article>
-            <i></i>
-            <h3>Garde le fil</h3>
+            <img src="plant-journal.svg" alt="" loading="lazy" />
+            <h3>Tiens ton journal</h3>
             <p>
-              Quand as-tu semé les radis ? Retrouve tes notes et photos dans le
-              journal. Prévois le prochain arrosage avec la météo du jardin.
+              Quand as-tu semé les radis ? Retrouve tes notes et tes photos,
+              puis consulte la météo pour prévoir le prochain arrosage.
             </p>
+            <a class="more" href="#fiche-7">Découvrir le suivi ↓</a>
           </article>
           <article>
-            <i></i>
-            <h3>Jardine à plusieurs</h3>
+            <img src="garden-together.svg" alt="" loading="lazy" />
+            <h3>Partage les soins</h3>
             <p>
-              Invite un proche, choisis ses droits et retrouve son champignon
-              sur la carte. Chacun peut consulter les soins déjà réalisés.
+              Invite un proche et choisis ses droits. Repère son Pousko sur la
+              carte et consulte les soins déjà réalisés.
             </p>
+            <a class="more" href="#fiche-8">Gérer les accès ↓</a>
           </article>
         </div>
       </section>
-      <section class="demo">
-        <img
-          src="placement.png"
-          loading="lazy"
-          alt="Six radis espacés de 2,5 cm avec le placement au doigt"
-        />
+      <section id="essai">
         <div>
-          <span class="tag">Sur la carte</span>
-          <h2>Un rang de radis en un geste</h2>
+          <small>Démo interactive</small>
+          <h2>À toi de <em>planter.</em></h2>
           <p>
-            Choisis les radis, puis le mode « Au doigt ». Fais glisser ton doigt
-            le long de la parcelle. Chaque plant apparaît à sa place. Vérifie le
-            résultat avant de valider la rangée.
+            Dans Cour’Vert, le mode « Au doigt » espace les plants pendant que
+            tu traces un rang. Essaie ici avec des radis.
           </p>
+          <a href="ecran-plan.webp">Voir le plan dans l’application ↗</a>
+        </div>
+        <div class="plot">
+          <label for="row">Fais glisser le curseur pour planter</label>
+          <div id="plants" aria-hidden="true"></div>
+          <input id="row" type="range" min="0" max="8" value="3" /><output
+            for="row"
+          ></output>
+        </div>
+      </section>
+      <section id="guide" aria-labelledby="titre-guide">
+        <div class="guide-head">
+          <small>Les fonctionnalités</small>
+          <h2 id="titre-guide">Le jardin,<br /><em>en détail.</em></h2>
+          <p>Ouvre une rubrique pour découvrir les outils de Cour’Vert.</p>
+          <div class="sprite" aria-hidden="true"></div>
+        </div>
+        <div class="entries">
+          <details id="fiche-1" open>
+            <summary>
+              <small aria-hidden="true">01</small>Le plan et les parcelles
+            </summary>
+            <div>
+              <p>
+                Retrouve ton terrain par adresse ou à l’aide de ta position. Sur
+                la photo aérienne de l’IGN, suis la clôture du bout du doigt
+                pour délimiter le jardin. Distingue les parcelles de culture,
+                les allées et les bâtiments par leur forme et leur couleur.
+                Zoome ou incline le plan pour changer de point de vue.
+              </p>
+              <p>
+                Garde un brouillon pendant que tu testes une disposition. Si tu
+                cultives plusieurs jardins, chacun conserve son plan. Passe du
+                potager aux fleurs et arbustes, ou filtre par catégorie,
+                étiquette et plant sans rien effacer.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-2">
+            <summary>
+              <small aria-hidden="true">02</small>Le catalogue et les variétés
+            </summary>
+            <div>
+              <p>
+                Avant de réserver un carré aux courgettes, consulte les périodes
+                de semis, le type de sol, l’exposition, les distances et les
+                soins sur la fiche de la variété.
+              </p>
+              <p>
+                Cherche parmi les fiches embarquées ou complète ta recherche en
+                ligne. Tu peux aussi créer une fiche personnalisée, préciser les
+                caractéristiques d’une variété et retrouver les plantes
+                proposées par la communauté.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-3">
+            <summary>
+              <small aria-hidden="true">03</small>L’identification par photo
+            </summary>
+            <div>
+              <p>
+                Une pousse a surgi entre deux rangs ? Cadre une seule plante ou
+                choisis une image dans ta galerie. Lorsque tu lances l’analyse,
+                la photo compressée est envoyée à Pl@ntNet.
+              </p>
+              <p>
+                Compare les espèces suggérées, leur nom scientifique et leur
+                score de confiance. Vérifie la plante avant de choisir la fiche
+                correspondante. L’analyse nécessite une connexion et dépend du
+                quota disponible.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-4">
+            <summary>
+              <small aria-hidden="true">04</small>Les conseils de plantation
+            </summary>
+            <div>
+              <p>
+                Consulte les idées de saison adaptées aux conditions du jardin,
+                puis regarde les recommandations pour la parcelle choisie.
+                Vérifie les associations avec les cultures voisines avant de
+                planter.
+              </p>
+              <p>
+                Place un plant à la fois, prépare un rang ou trace-le au doigt.
+                L’application reprend les distances de la fiche. Vérifie la
+                disposition et le nombre de plants avant de valider.
+              </p>
+              <a href="#essai">Essayer le placement au doigt ↑</a>
+            </div>
+          </details>
+          <details id="fiche-5">
+            <summary>
+              <small aria-hidden="true">05</small>La météo et l’arrosage
+            </summary>
+            <div>
+              <p>
+                Une averse est annoncée pour ce soir ? Consulte les prévisions
+                locales du jardin et retrouve la météo dans le calendrier avant
+                de décider quand arroser.
+              </p>
+              <p>
+                L’historique climatique donne du recul sur la saison. Le bilan
+                hydrique estime les besoins en eau. Vérifie aussi l’humidité de
+                la terre au pied des plants.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-6">
+            <summary>
+              <small aria-hidden="true">06</small>L’agenda et les récoltes
+            </summary>
+            <div>
+              <p>
+                Passe du calendrier mensuel au programme du jour. Planifie un
+                semis, une plantation ou un soin, précise les plants concernés
+                et ajoute une consigne pour la personne qui s’en occupe.
+              </p>
+              <p>
+                Prévois une plantation, puis saisis la date de mise en terre. Si
+                la fiche indique un délai de maturité, la période de récolte
+                estimée se décale automatiquement quand tu corriges cette date.
+                Filtre l’agenda par jardin pour préparer ta prochaine visite.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-7">
+            <summary>
+              <small aria-hidden="true">07</small>Les photos, les notes et le
+              journal
+            </summary>
+            <div>
+              <p>
+                Sélectionne un plant sur la carte pour retrouver ses photos, ses
+                observations et les prochains soins conseillés. Enregistre un
+                arrosage pour que les autres jardiniers sachent qu’il est fait.
+              </p>
+              <p>
+                Relie une note à plusieurs plants ou à une parcelle. Dans
+                l’agenda, rédige un bilan de la semaine et parcours l’historique
+                pour retrouver la date d’un soin ou les premières fleurs.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-8">
+            <summary>
+              <small aria-hidden="true">08</small>Les invitations et les droits
+            </summary>
+            <div>
+              <p>
+                Partage un code ou envoie une invitation par e-mail. Le
+                propriétaire valide les demandes d’accès, organise les membres
+                en groupes et attribue leurs droits.
+              </p>
+              <p>
+                Sur la carte, les Pousko indiquent la présence des autres
+                membres. Pour les changements soumis à validation, compare la
+                proposition au plan actuel avant de l’accepter ou de la refuser.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-9">
+            <summary>
+              <small aria-hidden="true">09</small>Les jardins publics et le
+              forum
+            </summary>
+            <div>
+              <p>
+                Ton jardin est privé par défaut. Tu décides de le publier et
+                peux explorer les plans que d’autres jardiniers ont choisi de
+                partager.
+              </p>
+              <p>
+                Avec un pseudo, pose une question sur le forum, réponds aux
+                autres membres et vote pour les publications. Dans les
+                actualités, parcours les articles par thème pour approfondir un
+                sujet.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-10">
+            <summary>
+              <small aria-hidden="true">10</small>Les messages privés
+            </summary>
+            <div>
+              <p>
+                Recherche un membre par son pseudo pour lui écrire en privé.
+                Retrouve ensuite la conversation dans tes discussions, sans
+                avoir à partager ton adresse e-mail.
+              </p>
+              <p>
+                Les messages sont chiffrés. Avant de changer de téléphone ou
+                d’effacer les données de l’application, sauvegarde ta clé privée
+                depuis la rubrique « Clé de messagerie » pour pouvoir relire tes
+                échanges.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-11">
+            <summary>
+              <small aria-hidden="true">11</small>Les jeux et la garde-robe de
+              Pousko
+            </summary>
+            <div>
+              <p>
+                Retrouve les paires dans Mémo’Vert, devine le mot du jour dans
+                Le Mot de Pousko ou fusionne des plantes identiques dans
+                Évolution végétale.
+              </p>
+              <p>
+                Les défis réussis rapportent des Koro. Au magasin, utilise-les
+                pour débloquer des chapeaux, des tenues et des accessoires.
+                Retrouve ton Pousko sur la carte et dans les échanges avec les
+                autres membres.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-13">
+            <summary>
+              <small aria-hidden="true">12</small>Les visites guidées de Pousko
+            </summary>
+            <div>
+              <p>
+                Choisis un parcours et suis les boutons que Pousko met en
+                évidence dans l’application. Tu peux passer une étape, revenir
+                dessus ou reprendre la visite sur un autre appareil avec ton
+                compte.
+              </p>
+              <p>
+                Chaque nouvelle étape validée rapporte 2 Koro. Le tutoriel garde
+                la trace de tes progrès sur les 45 étapes des neuf parcours. Les
+                fiches de lecture restent accessibles à tout moment.
+              </p>
+            </div>
+          </details>
+          <details id="fiche-12">
+            <summary>
+              <small aria-hidden="true">13</small>Le mode invité et le
+              hors-ligne
+            </summary>
+            <div>
+              <p>
+                En invité, ton potager reste sur ton téléphone. Sans réseau, tu
+                peux modifier le plan, lire les fiches embarquées et consulter
+                les données et les portions de carte encore en mémoire.
+              </p>
+              <p>
+                Avec un compte, les changements se synchronisent au retour du
+                réseau. Les nouvelles zones de carte, la météo à jour, les
+                échanges et le partage demandent une connexion. Pour signaler un
+                souci, ouvre « Donner mon avis » dans les paramètres.
+              </p>
+              <a href="confidentialite.html"
+                >Comment sont gérées mes données ?</a
+              >
+            </div>
+          </details>
         </div>
       </section>
       <section id="beta">
-        <h2>Teste Cour’Vert sur Android</h2>
+        <div class="sprite"></div>
+        <small>Bêta Android</small>
+        <h2>On jardine <em>ensemble ?</em></h2>
         <p>
-          Utilise le même compte Google pour les deux étapes. Une fois la bêta
-          disponible, installe l’application depuis Google Play.
+          Demande à rejoindre le groupe de test. Une fois membre, ouvre Google
+          Play avec le même compte Google pour participer au test et installer
+          Cour’Vert dès sa disponibilité.
         </p>
         <div class="actions">
           <a class="btn" href="https://groups.google.com/g/courvert-testeurs"
-            >1. Rejoindre le groupe</a
-          ><a
-            class="btn"
-            href="https://play.google.com/apps/testing/fr.courvert.app"
-            >2. Participer au test</a
+            >1. Rejoindre le groupe ↗</a
+          ><a href="https://play.google.com/apps/testing/fr.courvert.app"
+            >2. Ouvrir Google Play ↗</a
           >
         </div>
         <p>
-          Un souci ? Dans Paramètres, ouvre « Donner mon avis » ou
-          <a href="mailto:pouskogrow@gmail.com">écris à l’équipe</a>.
+          Besoin d’aide ?
+          <a
+            href="mailto:pouskogrow@gmail.com?subject=Acc%C3%A8s%20au%20test%20Cour%E2%80%99Vert"
+            >Demander un accès par e-mail</a
+          >
         </p>
       </section>
     </main>
+    <script src="garden.js"></script>
     <footer>
       <b>© Cour’Vert 2026</b><a href="confidentialite.html">Confidentialité</a
       ><a href="suppression.html">Supprimer mon compte</a

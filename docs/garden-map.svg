@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none">
+  <rect width="360" height="320" rx="30" fill="#E8EDDE"/>
+  <circle cx="306" cy="50" r="20" fill="#F5D99A"/>
+  <path d="M22 104c52-25 91-25 131-8 39 16 84 19 132-3 23-10 48-11 75-8v235H0V128c8-9 14-17 22-24Z" fill="#D6E4C9"/>
+  <path d="M-10 244c49-18 83-14 123 2 50 21 91 15 127-13 43-34 75-24 130-10" stroke="#F8F8F1" stroke-width="23" stroke-linecap="round"/>
+  <g transform="rotate(-8 178 166)">
+    <rect x="72" y="58" width="216" height="214" rx="28" fill="#FFFDF8" stroke="#CAD7BF" stroke-width="3"/>
+    <rect x="88" y="74" width="184" height="182" rx="20" fill="#E2EED4"/>
+    <path d="M97 168h166M181 83v162" stroke="#FFFDF8" stroke-width="12"/>
+    <rect x="99" y="87" width="72" height="70" rx="12" fill="#82A875"/>
+    <rect x="192" y="87" width="66" height="70" rx="12" fill="#A4BD7C"/>
+    <rect x="99" y="180" width="72" height="64" rx="12" fill="#AFC989"/>
+    <rect x="192" y="180" width="66" height="64" rx="12" fill="#6F9B6B"/>
+    <g fill="#285E43">
+      <path d="M111 109c8-6 15-3 17 7-9 1-15-1-17-7Zm17 7c1-10 8-14 16-10-2 9-7 12-16 10Zm15 16c8-6 15-3 17 7-9 1-15-1-17-7Zm17 7c1-10 8-14 16-10-2 9-7 12-16 10ZM112 198c9-6 16-2 17 7-8 2-15 0-17-7Zm17 7c2-9 9-12 17-8-3 8-9 11-17 8Zm22 18c8-6 15-3 17 7-9 1-15-1-17-7Zm17 7c1-10 8-14 16-10-2 9-7 12-16 10Z"/>
+    </g>
+    <g fill="#456F47">
+      <circle cx="208" cy="106" r="8"/><circle cx="233" cy="106" r="8"/><circle cx="208" cy="134" r="8"/><circle cx="233" cy="134" r="8"/>
+      <circle cx="207" cy="198" r="8"/><circle cx="232" cy="198" r="8"/><circle cx="207" cy="225" r="8"/><circle cx="232" cy="225" r="8"/>
+    </g>
+    <rect x="14" y="116" width="53" height="55" rx="13" fill="#F7F2DF" stroke="#C9D7BB" stroke-width="3"/>
+    <path d="m23 140 18-12 17 12v20H23v-20Z" fill="#D9A988"/><path d="m20 140 21-16 21 16" stroke="#896A54" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle cx="286" cy="260" r="32" fill="#245B40"/>
+  <path d="M286 278v-25m0 14c-11 0-18-7-18-18 11 0 18 7 18 18Zm0-9c0-11 7-18 18-18 0 11-7 18-18 18Z" stroke="#FFFDF8" stroke-width="3" stroke-linejoin="round"/>
+</svg>
